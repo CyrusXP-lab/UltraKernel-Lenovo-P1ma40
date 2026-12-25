@@ -36,3 +36,6 @@ Download the latest flashable zip from the **[Releases](../../releases)** sectio
 - **TheRangingBeast** — For the `3.18.100` upstreamed kernel source for MT6735P / P1ma40.
 - **topjohnwu** — For `magiskboot` binary used in the universal flasher.
 - **osm0sis** — For AnyKernel3 concepts and tools.
+
+## 💬 Support & Discussion
+- **XDA Forums Thread:** [Lenovo Vibe P1m UltraKernel Thread](https://xdaforums.com/t/kernel-3-18-100-p1ma40-universal-ultra-optimized-kernel-for-lenovo-vibe-p1m.4814687/)
