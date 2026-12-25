@@ -39,3 +39,6 @@ Download the latest flashable zip from the **[Releases](../../releases)** sectio
 
 ## 💬 Support & Discussion
 - **XDA Forums Thread:** [Lenovo Vibe P1m UltraKernel Thread](https://xdaforums.com/t/kernel-3-18-100-p1ma40-universal-ultra-optimized-kernel-for-lenovo-vibe-p1m.4814687/)
+
+## 💬 Support & Discussion
+- **XDA Thread:** [UltraKernel Thread](https://xdaforums.com/t/kernel-3-18-100-p1ma40-universal-ultra-optimized-kernel-for-lenovo-vibe-p1m.4814687/)
